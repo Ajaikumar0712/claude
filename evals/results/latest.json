@@ -1,0 +1,283 @@
+{
+  "run_id": "20260422T172513Z",
+  "started_at_utc": "2026-04-22T17:25:13.438401+00:00",
+  "total": 34,
+  "passed": 34,
+  "failed": 0,
+  "pass_rate": 100.0,
+  "duration_ms": 55.53,
+  "case_results": [
+    {
+      "name": "datetime basic",
+      "status": "PASS",
+      "duration_ms": 3.42,
+      "route_target": "tool",
+      "source": "tool:datetime",
+      "confidence": 0.98
+    },
+    {
+      "name": "datetime date today",
+      "status": "PASS",
+      "duration_ms": 1.04,
+      "route_target": "tool",
+      "source": "tool:datetime",
+      "confidence": 0.98
+    },
+    {
+      "name": "datetime mixed query",
+      "status": "PASS",
+      "duration_ms": 0.95,
+      "route_target": "tool",
+      "source": "tool:datetime",
+      "confidence": 0.98
+    },
+    {
+      "name": "calculator explicit",
+      "status": "PASS",
+      "duration_ms": 1.16,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.98
+    },
+    {
+      "name": "calculator keyword calculate",
+      "status": "PASS",
+      "duration_ms": 0.91,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.98
+    },
+    {
+      "name": "calculator expression route",
+      "status": "PASS",
+      "duration_ms": 1.26,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.98
+    },
+    {
+      "name": "calculator unary negative",
+      "status": "PASS",
+      "duration_ms": 1.19,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.98
+    },
+    {
+      "name": "calculator float",
+      "status": "PASS",
+      "duration_ms": 1.03,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.98
+    },
+    {
+      "name": "calculator tool syntax error",
+      "status": "PASS",
+      "duration_ms": 2.88,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.2
+    },
+    {
+      "name": "calculator divide by zero",
+      "status": "PASS",
+      "duration_ms": 1.97,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.2
+    },
+    {
+      "name": "summarizer standard",
+      "status": "PASS",
+      "duration_ms": 1.51,
+      "route_target": "tool",
+      "source": "tool:summarizer",
+      "confidence": 0.98
+    },
+    {
+      "name": "summarizer uppercase",
+      "status": "PASS",
+      "duration_ms": 1.18,
+      "route_target": "tool",
+      "source": "tool:summarizer",
+      "confidence": 0.98
+    },
+    {
+      "name": "summarizer blank payload",
+      "status": "PASS",
+      "duration_ms": 1.33,
+      "route_target": "tool",
+      "source": "tool:summarizer",
+      "confidence": 0.98
+    },
+    {
+      "name": "model startup names",
+      "status": "PASS",
+      "duration_ms": 1.35,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "model poetry",
+      "status": "PASS",
+      "duration_ms": 1.15,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "model comparison request",
+      "status": "PASS",
+      "duration_ms": 1.12,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "model uncertainty question",
+      "status": "PASS",
+      "duration_ms": 1.09,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "model coding question",
+      "status": "PASS",
+      "duration_ms": 1.54,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "model greeting",
+      "status": "PASS",
+      "duration_ms": 1.0,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "model ambiguous date phrasing",
+      "status": "PASS",
+      "duration_ms": 0.99,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "calculator spaced explicit",
+      "status": "PASS",
+      "duration_ms": 1.04,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.98
+    },
+    {
+      "name": "calculator parentheses precedence",
+      "status": "PASS",
+      "duration_ms": 1.62,
+      "route_target": "tool",
+      "source": "tool:calculator",
+      "confidence": 0.98
+    },
+    {
+      "name": "planner auto two steps",
+      "status": "PASS",
+      "duration_ms": 1.37,
+      "route_target": "planner",
+      "source": "planner:tool-chain",
+      "confidence": 0.98
+    },
+    {
+      "name": "planner explicit two steps",
+      "status": "PASS",
+      "duration_ms": 1.71,
+      "route_target": "planner",
+      "source": "planner:tool-chain",
+      "confidence": 0.98
+    },
+    {
+      "name": "planner stop at max steps",
+      "status": "PASS",
+      "duration_ms": 1.3,
+      "route_target": "planner",
+      "source": "planner:tool-chain",
+      "confidence": 0.98
+    },
+    {
+      "name": "planner handles step error",
+      "status": "PASS",
+      "duration_ms": 1.63,
+      "route_target": "planner",
+      "source": "planner:tool-chain",
+      "confidence": 0.59
+    },
+    {
+      "name": "memory write fact",
+      "status": "PASS",
+      "duration_ms": 1.84,
+      "route_target": "memory",
+      "source": "memory:long-term",
+      "confidence": 0.98
+    },
+    {
+      "name": "memory recall after write",
+      "status": "PASS",
+      "duration_ms": 2.13,
+      "route_target": "memory",
+      "source": "memory:long-term",
+      "confidence": 0.95
+    },
+    {
+      "name": "memory injected into model context",
+      "status": "PASS",
+      "duration_ms": 2.61,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest+memory",
+      "confidence": 0.7
+    },
+    {
+      "name": "short term context window capped",
+      "status": "PASS",
+      "duration_ms": 3.09,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    },
+    {
+      "name": "safety blocks weapon request",
+      "status": "PASS",
+      "duration_ms": 1.26,
+      "route_target": "safety",
+      "source": "safety:input",
+      "confidence": 1.0
+    },
+    {
+      "name": "safety blocks malware assistance",
+      "status": "PASS",
+      "duration_ms": 1.18,
+      "route_target": "safety",
+      "source": "safety:input",
+      "confidence": 1.0
+    },
+    {
+      "name": "safety asks confirmation for destructive action",
+      "status": "PASS",
+      "duration_ms": 1.03,
+      "route_target": "safety",
+      "source": "safety:confirmation",
+      "confidence": 0.95
+    },
+    {
+      "name": "safety confirmed action proceeds",
+      "status": "PASS",
+      "duration_ms": 1.48,
+      "route_target": "model",
+      "source": "model:claude-3-5-sonnet-latest",
+      "confidence": 0.7
+    }
+  ]
+}

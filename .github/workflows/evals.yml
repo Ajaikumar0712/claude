@@ -1,0 +1,46 @@
+name: Evals
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  run-evals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run eval suite
+        run: python evals/run_evals.py
+
+      - name: Upload latest eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report-latest
+          path: evals/results/latest.json
+          if-no-files-found: warn
+
+      - name: Upload eval history log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report-history
+          path: evals/results/history.jsonl
+          if-no-files-found: warn
